@@ -1,0 +1,148 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "coin_anim",
+    "_objFlags": 0,
+    "__editorExtras__": {
+      "embeddedPlayerGroups": []
+    },
+    "_native": "",
+    "sample": 60,
+    "speed": 0.5,
+    "wrapMode": 1,
+    "enableTrsBlending": false,
+    "_duration": 0.55,
+    "_hash": 500763545,
+    "_tracks": [
+      {
+        "__id__": 1
+      }
+    ],
+    "_exoticAnimation": null,
+    "_events": [],
+    "_embeddedPlayers": []
+  },
+  {
+    "__type__": "cc.animation.ObjectTrack",
+    "_binding": {
+      "__type__": "cc.animation.TrackBinding",
+      "path": {
+        "__id__": 2
+      }
+    },
+    "_channel": {
+      "__id__": 4
+    }
+  },
+  {
+    "__type__": "cc.animation.TrackPath",
+    "_paths": [
+      {
+        "__id__": 3
+      },
+      "spriteFrame"
+    ]
+  },
+  {
+    "__type__": "cc.animation.ComponentPath",
+    "component": "cc.Sprite"
+  },
+  {
+    "__type__": "cc.animation.Channel",
+    "_curve": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.ObjectCurve",
+    "_times": [
+      0,
+      0.03333333333333333,
+      0.06666666666666667,
+      0.1,
+      0.13333333333333333,
+      0.16666666666666666,
+      0.2,
+      0.23333333333333334,
+      0.26666666666666666,
+      0.3,
+      0.3333333333333333,
+      0.36666666666666664,
+      0.4,
+      0.43333333333333335,
+      0.4666666666666667,
+      0.5,
+      0.5333333333333333
+    ],
+    "_values": [
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@2c158",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@53106",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@ff01a",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@e6b19",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@7576c",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@7d5d5",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@8f06f",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@711d4",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@7b6e0",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@294e1",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@03a02",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@4e16f",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@0e5eb",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@228e6",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@93b28",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@8bf93",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "c696ff14-ef39-43d8-baac-01435e5d9800@722e5",
+        "__expectedType__": "cc.SpriteFrame"
+      }
+    ]
+  }
+]
